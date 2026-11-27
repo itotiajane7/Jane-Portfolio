@@ -1,0 +1,13 @@
+{
+  "name": "jane-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jane Wanjiku Itotia's personal portfolio website",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
